@@ -1,9 +1,9 @@
 
-Welcome to the helloSpringBoot wiki!
+# Spring Boot를 활용하여 Product에 대한 CRUD 메소드를 제공하는 REST API를 구현하라.
+
 ## 서혁규 
 
-[TOC]
-
+## 조건
 * Database 이름: helloProductDB-학번, 예) helloProductDB-191111 
 
 * Product Table 이름: productTable
@@ -14,10 +14,13 @@ Welcome to the helloSpringBoot wiki!
 
 * Postman을 활용하여 API 요청 및 응답 메시지를 보일 것
 
+
+
 ***
-### Spring Boot를 활용하여 Product에 대한 CRUD 메소드를 제공하는 REST API를 구현하라.
-1) Main URL: http://localhost:9090/api/v1/ 
-2) API method
+### Main URL
+ http://localhost:9090/api/v1/ 
+
+### API method
 * Create/Add(POST) create new product: http://localhost:9090/api/v1/products
 <pre><code>	@PostMapping(value = "/products")
 	public ResponseEntity<Product> postProduct(@RequestBody Product product) {
