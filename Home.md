@@ -22,7 +22,7 @@
 
 ### API method 
 
-![ProductController](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/java/kr/ac/hansung/cse/controller/ProductController.java)
+[ProductController.java](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/java/kr/ac/hansung/cse/controller/ProductController.java)
 
 * Create/Add(POST) create new product: http://localhost:9090/api/v1/products
 <pre><code>	@PostMapping(value = "/products")
