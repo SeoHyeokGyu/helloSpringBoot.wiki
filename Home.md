@@ -27,7 +27,7 @@ Welcome to the helloSpringBoot wiki!
  Fetch all products of a category: http://localhost:9090/api/v1/products/category/{category}
 
 - Update (PUT): modify values of product with id=N 
- PUT http://localhost: 9090/api/v1/products/{id}
+ PUT http://localhost:9090/api/v1/products/{id}
 
 - Delete (DELETE): delete product with id=N
  DELETE http://localhost:9090/api/v1/products/{id}
