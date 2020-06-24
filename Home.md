@@ -17,22 +17,98 @@ Welcome to the helloSpringBoot wiki!
 
 1) Main URL: http://localhost:9090/api/v1/ 
 2) API method
-[https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/java/kr/ac/hansung/cse/controller/ProductController.java](controller)
 - Create/Add(POST): create new product
+<pre><code>	@PostMapping(value = "/products")
+	public ResponseEntity<Product> postProduct(@RequestBody Product product) {
+		try {
+			Product _product = repository.save(new Product( product.getName(), product.getCategory(), product.getPrice(), product.getManufacturer(), product.getUnitInStock() , product.getDescription() ));
+			return new ResponseEntity<>( _product, HttpStatus.CREATED);
+		} catch (Exception e) {
+			return new ResponseEntity<>(null, HttpStatus.EXPECTATION_FAILED);
+		}
+	}</code></pre>
 * POST http://localhost:9090/api/v1/products
 ![7](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/resources/screenshot/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202020-06-24%20%EC%98%A4%ED%9B%84%206.16.32.png)
 - Retrieve/Get (GET): 
-* Get full list of products: http://localhost: 9090/api/v1/products
+* Get full list of products: http://localhost:9090/api/v1/products
+<pre><code> 	@GetMapping("/products")
+	public ResponseEntity<List<Product>> getAllCustomers() {
+		List<Product> products = new ArrayList<>();
+		try {
+			repository.findAll().forEach(products::add);
+// 조회한다. 
+			if (products.isEmpty()) {
+				return new ResponseEntity<>(HttpStatus.NO_CONTENT);
+			}
+			return new ResponseEntity<>(products, HttpStatus.OK);
+		} catch (Exception e) {
+			return new ResponseEntity<>(null, HttpStatus.INTERNAL_SERVER_ERROR);
+		}
+	}
+ </pre></code>
 ![4](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/resources/screenshot/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202020-06-24%20%EC%98%A4%ED%9B%84%203.21.33.png)
 * Get details of products with id=N: http://localhost:9090/api/v1/products/{id} 
+<pre><code>	@GetMapping("/products/{id}")
+	public ResponseEntity<Product> getProductById(@PathVariable("id") int id) {
+		Optional<Product> productData = repository.findById(id);
+
+		if (productData.isPresent()) {
+			return new ResponseEntity<>(productData.get(), HttpStatus.OK);
+		} else {
+			return new ResponseEntity<>(HttpStatus.NOT_FOUND);
+		}
+	}</pre></code>
+
 ![5](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/resources/screenshot/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202020-06-24%20%EC%98%A4%ED%9B%84%203.23.32.png)
 * Fetch all products of a category: http://localhost:9090/api/v1/products/category/{category}
+<pre><code>	@GetMapping(value = "products/category/{category}")
+	public ResponseEntity<List<Product>> findAllByCategory(@PathVariable String category) {
+		try {
+			List<Product> products = repository.findAllByCategory(category);
+
+			if (products.isEmpty()) {
+				return new ResponseEntity<>(HttpStatus.NO_CONTENT);
+			}
+			return new ResponseEntity<>(products, HttpStatus.OK);
+		} catch (Exception e) {
+			return new ResponseEntity<>(HttpStatus.EXPECTATION_FAILED);
+		}
+	}</pre></code>
+
 ![6](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/resources/screenshot/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202020-06-24%20%EC%98%A4%ED%9B%84%204.08.17.png)
-- Update (PUT): modify values of product with id=N 
-8 PUT http://localhost:9090/api/v1/products/{id}
+- Update (PUT): modify values of product with id=N:  http://localhost:9090/api/v1/products/{id}
+
+<pre><code>@PutMapping("/products/{id}")
+	public ResponseEntity<Product> updateProduct(@PathVariable("id") int id, @RequestBody Product product) {
+		Optional<Product> productData = repository.findById(id);
+
+		if (productData.isPresent()) {
+			Product _product = productData.get();
+			_product.setName(product.getName());
+			_product.setCategory(product.getCategory());
+			_product.setPrice(product.getPrice());
+			_product.setManufacturer(product.getManufacturer());
+			_product.setUnitInStock(product.getUnitInStock());
+			_product.setDescription(product.getDescription());
+
+			return new ResponseEntity<>(repository.save(_product), HttpStatus.OK);
+		} else {
+			return new ResponseEntity<>(HttpStatus.NOT_FOUND);
+		}
+	}</pre></code>
+
 ![8](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/resources/screenshot/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202020-06-24%20%EC%98%A4%ED%9B%84%206.16.45.png)
-- Delete (DELETE): delete product with id=N
-* DELETE http://localhost:9090/api/v1/products/{id}
+- Delete (DELETE): delete product with id=N: http://localhost:9090/api/v1/products/{id}
+<pre><code>	@DeleteMapping("/products/{id}")
+	public ResponseEntity<HttpStatus> deleteProduct(@PathVariable("id") int id) {
+		try {
+			repository.deleteById(id);
+			return new ResponseEntity<>(HttpStatus.NO_CONTENT);
+		} catch (Exception e) {
+			return new ResponseEntity<>(HttpStatus.EXPECTATION_FAILED);
+		}
+	}</pre></code>
+
 ![9](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/resources/screenshot/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202020-06-24%20%EC%98%A4%ED%9B%84%207.20.08.png)
 ***
 
