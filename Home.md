@@ -27,7 +27,8 @@ Welcome to the helloSpringBoot wiki!
 		} catch (Exception e) {
 			return new ResponseEntity<>(null, HttpStatus.EXPECTATION_FAILED);
 		}
-	}```
+	}
+```
 ![7](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/resources/screenshot/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202020-06-24%20%EC%98%A4%ED%9B%84%206.16.32.png)
 * Retrieve/Get (GET) Get full list of products: http://localhost:9090/api/v1/products
 <pre><code> 	@GetMapping("/products")
