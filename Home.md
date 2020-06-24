@@ -1,4 +1,4 @@
-![1](file:///Users/seohyeokgyu/Desktop/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202020-06-24%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%204.12.24.png)
+
 Welcome to the helloSpringBoot wiki!
 ## 서혁규 
 
@@ -19,20 +19,23 @@ Welcome to the helloSpringBoot wiki!
 
 - Create/Add(POST): create new product
  POST http://localhost:9090/api/v1/products
-
+![7](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/resources/screenshot/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202020-06-24%20%EC%98%A4%ED%9B%84%206.16.32.png)
 - Retrieve/Get (GET): 
  Get full list of products: http://localhost: 9090/api/v1/products
-
+![4](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/resources/screenshot/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202020-06-24%20%EC%98%A4%ED%9B%84%203.21.33.png)
  Get details of products with id=N: http://localhost:9090/api/v1/products/{id} 
-
+![5](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/resources/screenshot/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202020-06-24%20%EC%98%A4%ED%9B%84%203.23.32.png)
  Fetch all products of a category: http://localhost:9090/api/v1/products/category/{category}
-
+![6](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/resources/screenshot/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202020-06-24%20%EC%98%A4%ED%9B%84%204.08.17.png)
 - Update (PUT): modify values of product with id=N 
  PUT http://localhost:9090/api/v1/products/{id}
-
+![8](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/resources/screenshot/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202020-06-24%20%EC%98%A4%ED%9B%84%206.16.45.png)
 - Delete (DELETE): delete product with id=N
  DELETE http://localhost:9090/api/v1/products/{id}
 
 ***
 
 Spring Boot의 actuator를 활용하여 Products REST API에 대한 URL Mapping 정보를 캡쳐해서 보여라.
+![1](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/resources/screenshot/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202020-06-24%20%EC%98%A4%ED%9B%84%203.01.19.png)
+![2](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/resources/screenshot/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202020-06-24%20%EC%98%A4%ED%9B%84%203.01.48.png)
+![3](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/resources/screenshot/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202020-06-24%20%EC%98%A4%ED%9B%84%203.01.57.png)
