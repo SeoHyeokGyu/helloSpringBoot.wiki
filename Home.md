@@ -14,7 +14,7 @@ Welcome to the helloSpringBoot wiki!
 * Postman을 활용하여 API 요청 및 응답 메시지를 보일 것
 
 ***
-
+# Spring Boot를 활용하여 Product에 대한 CRUD 메소드를 제공하는 REST API를 구현하라.
 1) Main URL: http://localhost:9090/api/v1/ 
 2) API method
 * Create/Add(POST) create new product: http://localhost:9090/api/v1/products
@@ -111,7 +111,7 @@ Welcome to the helloSpringBoot wiki!
 ![9](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/resources/screenshot/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202020-06-24%20%EC%98%A4%ED%9B%84%207.20.08.png)
 ***
 
-Spring Boot의 actuator를 활용하여 Products REST API에 대한 URL Mapping 정보를 캡쳐해서 보여라.
+# Spring Boot의 actuator를 활용하여 Products REST API에 대한 URL Mapping 정보를 캡쳐해서 보여라.
 ![1](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/resources/screenshot/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202020-06-24%20%EC%98%A4%ED%9B%84%203.01.19.png)
 ![2](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/resources/screenshot/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202020-06-24%20%EC%98%A4%ED%9B%84%203.01.48.png)
 ![3](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/resources/screenshot/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202020-06-24%20%EC%98%A4%ED%9B%84%203.01.57.png)
