@@ -18,7 +18,7 @@ Welcome to the helloSpringBoot wiki!
 - Retrieve/Get (GET): 
  Get full list of products: http://localhost: 9090/api/v1/products
 
- Get details of products with id=N: http://localhost:8080/api/v1/products/{id} 
+ Get details of products with id=N: http://localhost:9090/api/v1/products/{id} 
 
  Fetch all products of a category: http://localhost:9090/api/v1/products/category/{category}
 
@@ -30,4 +30,4 @@ Welcome to the helloSpringBoot wiki!
 
 ***
 
-Spring Boot의 actuator를 활용하여 Products REST API에 대한 URL Mapping 정보를 캡 쳐해서 보여라.
+Spring Boot의 actuator를 활용하여 Products REST API에 대한 URL Mapping 정보를 캡쳐해서 보여라.
