@@ -32,7 +32,7 @@ Welcome to the helloSpringBoot wiki!
 ![8](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/resources/screenshot/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202020-06-24%20%EC%98%A4%ED%9B%84%206.16.45.png)
 - Delete (DELETE): delete product with id=N
  DELETE http://localhost:9090/api/v1/products/{id}
-
+![9](https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/resources/screenshot/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202020-06-24%20%EC%98%A4%ED%9B%84%207.20.08.png)
 ***
 
 Spring Boot의 actuator를 활용하여 Products REST API에 대한 URL Mapping 정보를 캡쳐해서 보여라.
