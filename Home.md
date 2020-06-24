@@ -22,6 +22,7 @@
 
 ### API method
 * Create/Add(POST) create new product: http://localhost:9090/api/v1/products
+https://github.com/SeoHyeokGyu/helloSpringBoot/blob/master/src/main/java/kr/ac/hansung/cse/controller/ProductController.java
 <pre><code>	@PostMapping(value = "/products")
 	public ResponseEntity<Product> postProduct(@RequestBody Product product) {
 		try {
